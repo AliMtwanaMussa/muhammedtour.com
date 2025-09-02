@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="64" viewBox="0 0 256 64">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a6fdc"/>
+      <stop offset="1" stop-color="#053a6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="64" rx="12" fill="url(#ocean)"/>
+  <g transform="translate(12,12)">
+    <path d="M18 26 L30 10 L42 26 Z" fill="#ff7a00"/>
+    <path d="M22 26 L30 16 L38 26 Z" fill="#ffd2b0"/>
+    <circle cx="12" cy="10" r="4" fill="#ff7a00"/>
+    <text x="60" y="26" fill="#ffffff" font-family="Outfit, Arial" font-weight="800" font-size="16">MUHAMMED</text>
+    <text x="60" y="42" fill="#ffd2b0" font-family="Outfit, Arial" font-weight="700" font-size="12">TOUR & SAFARI</text>
+  </g>
+</svg>

@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Muhammed Tour & Safari</title>
+  <meta name="description" content="Get in touch with Muhammed Tour & Safari. Office in Tunguu, Zanzibar. We respond quickly on WhatsApp and email.">
+  <meta name="keywords" content="Contact Zanzibar tours, WhatsApp Zanzibar safari">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ff7a00;
+      --primary-dark: #e06d00;
+      --ocean-dark: #004466;
+      --ocean-medium: #0099cc;
+      --ocean-light: #42c6f1;
+      --sand: #fdc897;
+      --sunset: #ffb347;
+      --light: #ffffff;
+      --gray: #f5f5f5;
+      --text-dark: #290303;
+      --text-light: #777;
+      --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      --transition: all 0.3s ease;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Outfit', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: var(--gray);
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    /* Header Styles */
+    .topbar {
+      background: linear-gradient(180deg, var(--ocean-light), var(--ocean-medium), var(--ocean-dark));
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: var(--shadow);
+    }
+    
+    .flex-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    
+    .logo-svg {
+      height: 50px;
+      width: auto;
+    }
+    
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+    }
+    
+    .hamburger span {
+      width: 25px;
+      height: 3px;
+      background-color: var(--light);
+      margin: 3px 0;
+      transition: var(--transition);
+    }
+    
+    .nav {
+      display: flex;
+    }
+    
+    .menu {
+      display: flex;
+      list-style: none;
+      align-items: center;
+    }
+    
+    .menu li {
+      margin: 0 10px;
+      position: relative;
+    }
+    
+    .menu a {
+      color: var(--light);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 17px;
+      padding: 10px 16px;
+      border-radius: 4px;
+      transition: var(--transition);
+      display: inline-block;
+    }
+    
+    .menu a:hover {
+      color: var(--sand);
+    }
+    
+    .menu .active {
+      color: var(--primary);
+    }
+    
+    .has-dropdown:hover .dropdown {
+      display: block;
+    }
+    
+    .dropdown {
+      display: none;
+      position: absolute;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(6px);
+      box-shadow: var(--shadow);
+      border-radius: 4px;
+      padding: 10px 0;
+      min-width: 200px;
+      top: 100%;
+      left: 0;
+      z-index: 100;
+    }
+    
+    .dropdown li {
+      margin: 0;
+    }
+    
+    .dropdown a {
+      color: var(--light);
+      display: block;
+      padding: 8px 15px;
+    }
+    
+    .dropdown a:hover {
+      background-color: rgba(0, 0, 0, 0.3);
+      color: var(--sunset);
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+    }
+    
+    .btn-primary {
+      background-color: var(--primary);
+      color: var(--light);
+    }
+    
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+    }
+    
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: var(--light);
+    }
+    
+    .btn-whatsapp:hover {
+      background-color: #128C7E;
+    }
+    
+    /* Contact Page Styles */
+    .contact-page {
+      position: relative;
+      padding: 80px 0;
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1569949381669-ecf31ae8e613?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80') center center/cover no-repeat;
+      color: var(--light);
+    }
+    
+    .section-head {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    
+    .section-head h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: var(--light);
+    }
+    
+    .section-head p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+      color: rgba(255, 255, 255, 0.9);
+    }
+    
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+    }
+    
+    .contact-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+    }
+    
+    .contact-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: var(--light);
+    }
+    
+    .contact-card p {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .contact-card i {
+      margin-right: 10px;
+      color: var(--primary);
+      font-size: 1.2rem;
+      width: 24px;
+    }
+    
+    .social {
+      display: flex;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    
+    .social a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      color: var(--light);
+      transition: var(--transition);
+    }
+    
+    .social a:hover {
+      background: var(--primary);
+      transform: translateY(-3px);
+    }
+    
+    .map-embed {
+      margin-top: 20px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    
+    .form {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+    }
+    
+    .form h3 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: var(--light);
+    }
+    
+    .form label {
+      display: block;
+      margin-bottom: 15px;
+      color: var(--light);
+      font-weight: 500;
+    }
+    
+    .form input,
+    .form select,
+    .form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--light);
+      font-family: 'Outfit', sans-serif;
+      margin-top: 5px;
+      transition: var(--transition);
+    }
+    
+    .form input:focus,
+    .form select:focus,
+    .form textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: rgba(255, 255, 255, 0.15);
+    }
+    
+    .form input::placeholder,
+    .form textarea::placeholder {
+      color: rgba(255, 255, 255, 0.7);
+    }
+    
+    .form button {
+      width: 100%;
+      padding: 12px;
+      font-size: 1.1rem;
+    }
+    
+    /* Footer Styles */
+    .footer {
+      background: linear-gradient(180deg, var(--ocean-medium), var(--ocean-dark));
+      color: var(--light);
+      padding: 60px 0 20px;
+      margin-top: 0;
+    }
+    
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+    }
+    
+    .footer h3,
+    .footer h4 {
+      margin-bottom: 20px;
+      color: var(--light);
+    }
+    
+    .footer h4 {
+      color: var(--sunset);
+    }
+    
+    .footer p {
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 20px;
+    }
+    
+    .links {
+      list-style: none;
+    }
+    
+    .links li {
+      margin-bottom: 10px;
+    }
+    
+    .links a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    
+    .links a:hover {
+      color: var(--primary);
+    }
+    
+    .contact-list {
+      list-style: none;
+    }
+    
+    .contact-list li {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+    }
+    
+    .contact-list i {
+      margin-right: 10px;
+      color: var(--primary);
+    }
+    
+    .footnote {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .policy a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      margin: 0 5px;
+      transition: var(--transition);
+    }
+    
+    .policy a:hover {
+      color: var(--primary);
+    }
+    
+    /* WhatsApp Float Button */
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 25px;
+      right: 25px;
+      background-color: #25D366;
+      color: var(--light);
+      border-radius: 50%;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    
+    .whatsapp-float:hover {
+      background-color: #128C7E;
+      transform: translateY(-5px);
+    }
+    
+    /* Responsive Styles */
+    @media (max-width: 992px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .hamburger {
+        display: flex;
+      }
+      
+      .nav {
+        position: fixed;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 80px);
+        background: linear-gradient(180deg, var(--ocean-medium), var(--ocean-dark));
+        transition: var(--transition);
+        overflow-y: auto;
+      }
+      
+      .nav.active {
+        left: 0;
+      }
+      
+      .menu {
+        flex-direction: column;
+        padding: 20px;
+      }
+      
+      .menu li {
+        margin: 10px 0;
+        width: 100%;
+      }
+      
+      .dropdown {
+        position: static;
+        display: none;
+        width: 100%;
+        box-shadow: none;
+        background-color: rgba(0, 0, 0, 0.2);
+      }
+      
+      .has-dropdown:hover .dropdown {
+        display: none;
+      }
+      
+      .has-dropdown.active .dropdown {
+        display: block;
+      }
+      
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      
+      .contact-card,
+      .form {
+        padding: 20px;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+      
+      .footnote {
+        flex-direction: column;
+        text-align: center;
+      }
+      
+      .policy {
+        margin-top: 10px;
+      }
+      
+      .section-head h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<header class="topbar">
+  <div class="container flex-between">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+  <img src="assets/img/logo.png" alt="Mohammed Zanzibar Tour & Safari Logo" style="height:100px; margin-top:-16px; display:block;">
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <ul class="menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="#">Safari</a>
+          <ul class="dropdown">
+            <li><a href="tours.html?package=Serengeti 5D">Serengeti Safari</a></li>
+            <li><a href="tours.html?package=Ngorongoro 4D">Ngorongoro Crater</a></li>
+            <li><a href="tours.html?package=Kilimanjaro 7D">Kilimanjaro Trek</a></li>
+            <li><a href="tours.html?package=Tarangire 1D">Tarangire</a></li>
+            <li><a href="tours.html?package=Mikumi 2D">Mikumi Safari</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="zanzibar.html">Zanzibar</a>
+          <ul class="dropdown">
+            <li><a href="zanzibar.html#spice">Spice Farm Tour</a></li>
+            <li><a href="zanzibar.html#mnemba">Mnemba Dolphin & Snorkeling</a></li>
+            <li><a href="zanzibar.html#jozani">Jozani Forest</a></li>
+            <li><a href="zanzibar.html#safariblue">Safari Blue</a></li>
+            <li><a href="zanzibar.html#prison">Prison Island</a></li>
+            <li><a href="zanzibar.html#nakupenda">Nakupenda Sandbank</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+          <li class="cta"><a href="booking.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Now</a></li>
+          <li class="cta"><a target="_blank" href="https://wa.me/255718665620" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contact-page section">
+    <div class="container">
+      <header class="section-head">
+        <h1>Contact Us</h1>
+        <p>We're happy to answer questions and help you plan the perfect trip.</p>
+      </header>
+
+      <div class="grid-2 contact-grid">
+        <div class="contact-card">
+          <h3>Office</h3>
+          <p><i class="fa-solid fa-location-dot"></i> Tunguu, Zanzibar</p>
+          <p><i class="fa-solid fa-phone"></i> +255 718 665 620</p>
+          <p><i class="fa-solid fa-envelope"></i> muhammedsalum625@gmail.com</p>
+          <div class="social">
+            <a href="https://www.facebook.com/share/1BxfVFNu4J/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/muhammed_zanzibar/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/255718665620" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15867.108004960853!2d39.2242834!3d-6.1654178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185cd059242fbddf%3A0xdc1f0f9a00e4e2f0!2sTunguu%2C%20Zanzibar!5e0!3m2!1sen!2stz!4v1689323456789!5m2!1sen!2stz" width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <form class="form" id="contact-form">
+          <h3>Send a Message</h3>
+          <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+          <label>Email<input type="email" name="email" placeholder="you@email.com" required></label>
+          <label>Phone<input type="tel" name="phone" placeholder="+255 7xx xxx xxx" required></label>
+          <label>Subject
+            <select name="subject" required>
+              <option value="">Select Subject</option>
+              <option>Booking</option>
+              <option>Inquiry</option>
+              <option>Feedback</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" placeholder="How can we help?" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  
+<footer class="footer">
+  <div class="container grid-4">
+    <div>
+      <img src="assets/img/logo.png" alt="Mohammed Zanzibar Logo" style="height:150px; margin-bottom:2px;">
+      <p>Trusted Zanzibar & Tanzania safaris: Serengeti, Ngorongoro, Kilimanjaro, and island excursions.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/share/1BxfVFNu4J/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/muhammed_zanzibar/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/255718665620" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Safari</a></li>
+        <li><a href="zanzibar.html">Zanzibar</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Top Tours</h4>
+      <ul class="links">
+        <li><a href="tours.html#serengeti">Serengeti Migration</a></li>
+        <li><a href="zanzibar.html#mnemba">Mnemba Snorkeling</a></li>
+        <li><a href="zanzibar.html#safariblue">Safari Blue</a></li>
+        <li><a href="zanzibar.html#spice">Spice Farm</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-location-dot"></i> Tunguu, Zanzibar, Tanzania</li>
+        <li><i class="fa-solid fa-phone"></i> +255 718 665 620</li>
+        <li><i class="fa-solid fa-envelope"></i> muhammedsalum625@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footnote">
+    <p>© 2025 Muhammed Tour & Safari. All rights reserved.</p>
+    <div class="policy">
+      <a href="#">Terms</a> • <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/255718665620?text=Hello%20Muhammed%20Tours%2C%20I%27m%20interested%20in%20your%20tours." 
+     class="whatsapp-float" 
+     target="_blank" 
+     aria-label="Chat on WhatsApp">
+     <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Mobile menu toggle
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    
+    hamburger.addEventListener('click', () => {
+      nav.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+    
+    // Dropdown menu for mobile
+    const dropdownToggles = document.querySelectorAll('.has-dropdown > a');
+    
+    dropdownToggles.forEach(toggle => {
+      toggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          const parent = toggle.parentElement;
+          parent.classList.toggle('active');
+        }
+      });
+    });
+    
+    // Form submission
+    const contactForm = document.getElementById('contact-form');
+    
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Basic validation
+        const name = contactForm.elements['name'].value;
+        const email = contactForm.elements['email'].value;
+        const message = contactForm.elements['message'].value;
+        
+        if (name && email && message) {
+          // Here you would typically send the form data to a server
+          alert('Thank you for your message! We will get back to you soon.');
+          contactForm.reset();
+        } else {
+          alert('Please fill in all required fields.');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

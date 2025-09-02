@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safaris in Tanzania | Muhammed Tour & Safari</title>
+  <meta name="description" content="Explore Serengeti, Ngorongoro, Tarangire and Kilimanjaro with our licensed guides. Tailored itineraries and comfortable vehicles.">
+  <meta name="keywords" content="Tanzania safari, Serengeti, Ngorongoro, Tarangire, Kilimanjaro trek">
+  <link rel="canonical" href="https://example.com/tours.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/img/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Muhammed Tour and Safari",
+    "image": "assets/img/logo.svg",
+    "telephone": "+255718665620",
+    "email": "muhammedsalum625@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tunguu",
+      "addressRegion": "Zanzibar",
+      "addressCountry": "TZ"
+    },
+    "url": "https://example.com/tours.html",
+    "sameAs": [
+      "https://www.instagram.com/muhammed_zanzibar/",
+      "https://www.facebook.com/"
+    ]
+  }
+  </script>
+  <style>
+/* Body & hero */
+body {
+  background: #f8f8f8;
+  font-family: 'Outfit', sans-serif;
+}
+
+#tour-hero {
+  width: 100%;
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+#tour-hero::after {
+  content: "";
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.35);
+  border-radius: 12px;
+}
+
+/* Container */
+.safari-details-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.safari-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.safari-images {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Images */
+.safari-image {
+  height: 250px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease;
+}
+
+.safari-image.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.safari-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.safari-image:hover img {
+  transform: scale(1.05);
+}
+
+/* Paragraphs */
+.safari-paragraph {
+  background: #fff;
+  color: #333;
+  padding: 1.5rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  line-height: 1.6;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+  opacity: 1; /* visible immediately */
+  transform: translateX(0);
+  transition: none; /* no animation for paragraphs */
+}
+
+.safari-paragraph span {
+  position: relative;
+  z-index: 1;
+}
+
+/* Title animation */
+#tour-title {
+  animation: fadeInDown 1s ease;
+}
+
+@keyframes fadeInDown {
+  from {opacity:0; transform:translateY(-30px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .safari-details-container {flex-direction: column;}
+  .safari-images {order:-1;}
+}
+
+  </style>
+</head>
+
+<body>
+<header class="topbar">
+  <div class="container flex-between">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+  <img src="assets/img/logo.png" alt="Mohammed Zanzibar Tour & Safari Logo" style="height:100px; margin-top:-16px; display:block;">
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <ul class="menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="#">Safari</a>
+          <ul class="dropdown">
+            <li><a href="tours.html?package=Serengeti 5D">Serengeti Safari</a></li>
+            <li><a href="tours.html?package=Ngorongoro 4D">Ngorongoro Crater</a></li>
+            <li><a href="tours.html?package=Kilimanjaro 7D">Kilimanjaro Trek</a></li>
+            <li><a href="tours.html?package=Tarangire 1D">Tarangire</a></li>
+            <li><a href="tours.html?package=Mikumi 2D">Mikumi Safari</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="zanzibar.html">Zanzibar</a>
+          <ul class="dropdown">
+            <li><a href="zanzibar.html#spice">Spice Farm Tour</a></li>
+            <li><a href="zanzibar.html#mnemba">Mnemba Dolphin & Snorkeling</a></li>
+            <li><a href="zanzibar.html#jozani">Jozani Forest</a></li>
+            <li><a href="zanzibar.html#safariblue">Safari Blue</a></li>
+            <li><a href="zanzibar.html#prison">Prison Island</a></li>
+            <li><a href="zanzibar.html#nakupenda">Nakupenda Sandbank</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+       <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+          <li class="cta"><a href="booking.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Now</a></li>
+          <li class="cta"><a target="_blank" href="https://wa.me/255718665620" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <!-- Dynamic hero image -->
+    <div id="tour-hero"></div>
+
+    <header class="section-head">
+      <h1 id="tour-title">Safari Details</h1>
+    </header>
+
+    <div class="safari-details-container">
+      <div class="safari-info" id="tour-description">
+        <!-- Paragraphs will be inserted here -->
+      </div>
+      
+      <div class="safari-images" id="tour-images">
+        <!-- Images will be inserted here -->
+      </div>
+    </div>
+  </main>
+
+
+<footer class="footer">
+  <div class="container grid-4">
+    <div>
+      <img src="assets/img/logo.png" alt="Mohammed Zanzibar Logo" style="height:150px; margin-bottom:2px;">
+      <p>Trusted Zanzibar & Tanzania safaris: Serengeti, Ngorongoro, Kilimanjaro, and island excursions.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/share/1BxfVFNu4J/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/muhammed_zanzibar/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/255718665620" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tours.html">Safari</a></li>
+        <li><a href="zanzibar.html">Zanzibar</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Top Tours</h4>
+      <ul class="links">
+        <li><a href="tours.html#serengeti">Serengeti Migration</a></li>
+        <li><a href="zanzibar.html#mnemba">Mnemba Snorkeling</a></li>
+        <li><a href="zanzibar.html#safariblue">Safari Blue</a></li>
+        <li><a href="zanzibar.html#spice">Spice Farm</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-location-dot"></i> Tunguu, Zanzibar, Tanzania</li>
+        <li><i class="fa-solid fa-phone"></i> +255 718 665 620</li>
+        <li><i class="fa-solid fa-envelope"></i> muhammedsalum625@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footnote">
+    <p>© 2025 Muhammed Tour & Safari. All rights reserved.</p>
+    <div class="policy">
+      <a href="#">Terms</a> • <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Safari details with hero + paragraphs
+// Safari details JS
+const safariDetails = {
+  "Serengeti 5D": {
+    hero: "assets/img/serengeti3.jpg",
+    details: [
+      {text:"Serengeti Migration offers the world’s greatest wildlife spectacle. Witness millions of wildebeest, zebras, and gazelles crossing the plains in search of fresh grazing. Our expert guides will take you to prime viewing locations for this incredible natural phenomenon", bg:"assets/img/serengeti1.jpg"},
+      {text:"This safari is family-friendly with options for children. Comfortable lodges and tented camps provide authentic African experiences with modern amenities. Our professional team ensures safety and enjoyment for all ages throughout your adventure", bg:"assets/img/mikumi2.jpeg"}
+    ]
+  },
+  "Ngorongoro 4D": {
+    hero: "assets/img/ngorongoro.jpg",
+    details: [
+      {text:"Ngorongoro & Lake Manyara safari takes you into the iconic crater, a UNESCO World Heritage Site teeming with wildlife. Spot the Big Five in this natural amphitheater, home to over 25,000 animals including rare black rhinos and predators", bg:"assets/img/ngorongoro.jpg"},
+      {text:"Perfect for families, this safari includes expert guides who share fascinating insights about the ecosystem. Enjoy comfortable accommodations and delicious meals while experiencing one of Africa's most spectacular wildlife destinations", bg:"assets/img/ngorongoro2.jpg"}
+    ]
+  },
+  "Kilimanjaro 7D": {
+    hero: "assets/img/kilimanjaro.jpeg",
+    details: [
+      {text:"Kilimanjaro Trek via Machame route offers a rewarding ascent through diverse ecosystems from rainforest to arctic summit. Our experienced guides provide essential support, proper acclimatization, and motivation to help you reach Uhuru Peak", bg:"assets/img/kilimanjaro.jpeg"},
+      {text:"Guided by certified mountain crews with safety equipment and medical oxygen. We maintain small group sizes for personalized attention. Porters carry equipment, leaving you free to enjoy the breathtaking landscapes on your way to the roof of Africa", bg:"assets/img/kilimanjaro2.jpeg"}
+    ]
+  },
+  "Mikumi 2D": {
+    hero: "assets/img/mikumi1.jpg",
+    details: [
+      {text:"Mikumi National Park safari offers a classic Tanzanian wildlife experience just a few hours from Dar es Salaam. The park's floodplain ecosystem supports large herds of elephants, lions, giraffes, and numerous bird species in their natural habitat.", bg:"assets/img/mikumi1.jpg"},
+      {text:"Enjoy morning and evening game drives with professional guides who know the best viewing spots. Comfortable lodging and authentic bush meals enhance your wilderness experience. Perfect for those with limited time seeking a genuine safari adventure.", bg:"assets/img/mikumi2.jpeg"}
+    ]
+  },
+  "Tarangire 1D": {
+    hero: "assets/img/tarangire1.jpeg",
+    details: [
+      {text:"Tarangire Safari is a short but memorable trip featuring massive elephant herds and ancient baobab trees. The Tarangire River attracts diverse wildlife, especially in the dry season, creating exceptional game viewing opportunities throughout the year", bg:"assets/img/tarangire1.jpeg"},
+      {text:"Family-friendly and safe, with professional guides providing educational insights about the ecosystem. Our day trip includes comfortable transportation and picnic lunch amidst spectacular scenery. An ideal introduction to Tanzania's wildlife for all ages", bg:"assets/img/tarangire2.jpeg"}
+    ]
+  }
+};
+
+const params = new URLSearchParams(window.location.search);
+const packageName = params.get('package');
+const titleElem = document.getElementById('tour-title');
+const descElem = document.getElementById('tour-description');
+const imagesElem = document.getElementById('tour-images');
+const heroElem = document.getElementById('tour-hero');
+
+if(packageName && safariDetails[packageName]){
+  titleElem.textContent = packageName + " Safari";
+  heroElem.style.backgroundImage = `url('${safariDetails[packageName].hero}')`;
+
+  safariDetails[packageName].details.forEach((item,index)=>{
+    // Paragraphs plain
+    const para = document.createElement('div');
+    para.className = 'safari-paragraph';
+    para.innerHTML = `<span>${item.text}</span>`;
+    descElem.appendChild(para);
+
+    // Images with animation
+    const imgDiv = document.createElement('div');
+    imgDiv.className = 'safari-image';
+    imgDiv.innerHTML = `<img src="${item.bg}" alt="${packageName} Image ${index+1}">`;
+    imagesElem.appendChild(imgDiv);
+    setTimeout(()=> imgDiv.classList.add('visible'), index*600);
+  });
+} else {
+  titleElem.textContent = "Choose a Safari";
+  heroElem.style.backgroundImage = "url('assets/img/safari2.jpg')";
+  const para = document.createElement('div');
+  para.className = 'safari-paragraph';
+  para.innerHTML = "<span>Please select a safari package to see full details.</span>";
+  descElem.appendChild(para);
+}
+
+</script>
+
+  <!-- Floating WhatsApp Button -->
+<a href="https://wa.me/255718665620?text=Hello%20Muhammed%20Tours%2C%20I%27m%20interested%20in%20your%20tours." 
+   class="whatsapp-float" 
+   target="_blank" 
+   aria-label="Chat on WhatsApp">
+   <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</body>
+</html>

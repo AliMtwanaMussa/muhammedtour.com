@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking | Muhammed Tour & Safari</title>
+  <meta name="description" content="Secure your reservation with Muhammed Tour & Safari. Simple form that sends to WhatsApp or email.">
+  <meta name="keywords" content="Book Zanzibar, book safari, WhatsApp booking">
+  <link rel="canonical" href="https://example.com/booking.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="assets/img/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/script.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Muhammed Tour and Safari",
+    "image": "assets/img/logo.svg",
+    "telephone": "+255718665620",
+    "email": "muhammedsalum625@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tunguu",
+      "addressRegion": "Zanzibar",
+      "addressCountry": "TZ"
+    },
+    "url": "https://example.com/booking.html",
+    "sameAs": [
+      "https://www.instagram.com/muhammed_zanzibar/",
+      "https://www.facebook.com/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+<header class="topbar">
+  <div class="container flex-between">
+    <!-- Logo -->
+    <a href="index.html" class="logo">
+  <img src="assets/img/logo.png" alt="Mohammed Zanzibar Tour & Safari Logo" style="height:100px; margin-top:-16px; display:block;">
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open Menu"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <ul class="menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="#">Safari</a>
+          <ul class="dropdown">
+            <li><a href="tours.html?package=Serengeti 5D">Serengeti Safari</a></li>
+            <li><a href="tours.html?package=Ngorongoro 4D">Ngorongoro Crater</a></li>
+            <li><a href="tours.html?package=Kilimanjaro 7D">Kilimanjaro Trek</a></li>
+            <li><a href="tours.html?package=Tarangire 1D">Tarangire</a></li>
+            <li><a href="tours.html?package=Mikumi 2D">Mikumi Safari</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <a href="zanzibar.html">Zanzibar</a>
+          <ul class="dropdown">
+            <li><a href="zanzibar.html#spice">Spice Farm Tour</a></li>
+            <li><a href="zanzibar.html#mnemba">Mnemba Dolphin & Snorkeling</a></li>
+            <li><a href="zanzibar.html#jozani">Jozani Forest</a></li>
+            <li><a href="zanzibar.html#safariblue">Safari Blue</a></li>
+            <li><a href="zanzibar.html#prison">Prison Island</a></li>
+            <li><a href="zanzibar.html#nakupenda">Nakupenda Sandbank</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+          <li class="cta"><a href="booking.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book Now</a></li>
+          <li class="cta"><a target="_blank" href="https://wa.me/255718665620" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main class="container section">
+  <header class="section-head">
+    <h1>Secure Your Booking</h1>
+    <p>Fill the form — send via WhatsApp or Email in one click.</p>
+  </header>
+
+  <form class="form card" id="booking-form">
+    <div class="grid-2">
+      <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+      <label>Email<input type="email" name="email" placeholder="you@email.com" required></label>
+      <label>Phone<input type="tel" name="phone" placeholder="+255 7xx xxx xxx" required></label>
+      <label>Travel Date<input type="date" name="date" required></label>
+    </div>
+    <label>Guests<input type="number" name="guests" min="1" value="0" required></label>
+    <label>Package
+      <select name="package" id="packageSelect">
+        <option>---Select Safari Package---</option>
+        <option>Serengeti Migration — 5 Days</option>
+        <option>Ngorongoro & Lake Manyara — 4 Days</option>
+        <option>Kilimanjaro Trek — 7 Days</option>
+        <option>Tarangire Day Safari</option>
+        <option>Spice Farm & Stone Town</option>
+        <option>Mnemba Dolphin & Snorkeling</option>
+        <option>Jozani Forest & Kuza Cave</option>
+        <option>Safari Blue</option>
+        <option>Prison Island</option>
+        <option>Nakupenda Sandbank</option>
+      </select>
+    </label>
+    <div id="selectedPackages"></div>
+    <label>Notes<textarea name="notes" rows="4" placeholder="Preferences, pickup point, dietary..."></textarea></label>
+    <div class="grid-2">
+      <button type="button" id="sendWhatsApp" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Send via WhatsApp</button>
+      <button type="button" id="sendEmail" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Send via Email</button>
+    </div>
+    <p class="muted">We respect your privacy. Your data is only used to process this booking.</p>
+  </form>
+</main>
+
+<footer class="footer">
+  <div class="container grid-4">
+    <div>
+     <div class="flex-start" style="display: flex; align-items: center;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 60" style="height: 60px; margin-right: 10px;">
+        <polygon points="10,50 30,20 50,50 70,15 90,50" fill="#ff7a00"/>
+        <circle cx="68" cy="14" r="6" fill="#ff7a00"/>
+        <line x1="68" y1="6" x2="68" y2="2" stroke="#ff7a00" stroke-width="1"/>
+        <line x1="64" y1="8" x2="61" y2="5" stroke="#ff7a00" stroke-width="1"/>
+        <line x1="72" y1="8" x2="75" y2="5" stroke="#ff7a00" stroke-width="1"/>
+      </svg>
+      <div>
+        <h3 style="margin: 0; font-size: 20px; color: white;">MOHAMMED</h3>
+        <p style="margin: 0; font-size: 16px; color: #ff7a00; font-weight: 600;">TOUR AND SAFARI</p>
+      </div>
+    </div>
+
+    <p>Trusted Zanzibar & Tanzania safaris: Serengeti, Ngorongoro, Kilimanjaro, and island excursions.</p>
+    <div class="social">
+      <a href="https://www.facebook.com/share/1BxfVFNu4J/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/muhammed_zanzibar/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://wa.me/255718665620" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </div>
+  <div>
+    <h4>Quick Links</h4>
+    <ul class="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="tours.html">Safari</a></li>
+      <li><a href="zanzibar.html">Zanzibar</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Top Tours</h4>
+    <ul class="links">
+      <li><a href="tours.html#serengeti">Serengeti Migration</a></li>
+      <li><a href="zanzibar.html#mnemba">Mnemba Snorkeling</a></li>
+      <li><a href="zanzibar.html#safariblue">Safari Blue</a></li>
+      <li><a href="zanzibar.html#spice">Spice Farm</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Contact</h4>
+    <ul class="contact-list">
+      <li><i class="fa-solid fa-location-dot"></i> Tunguu, Zanzibar, Tanzania</li>
+      <li><i class="fa-solid fa-phone"></i> +255 718 665 620</li>
+      <li><i class="fa-solid fa-envelope"></i> muhammedsalum625@gmail.com</li>
+    </ul>
+  </div>
+</div>
+<div class="container footnote">
+  <p>© 2025 Muhammed Tour & Safari. All rights reserved.</p>
+  <div class="policy">
+    <a href="#">Terms</a> • <a href="#">Privacy</a>
+  </div>
+</div>
+</footer>
+
+<style>
+body {
+  background: url('assets/img/visitors1.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #f7fffa;
+  border: 2px solid #04b144;
+  transition: all 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.35);
+  z-index: -1;
+}
+
+.form.card {
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  max-width: 700px;
+  margin: auto;
+}
+
+main.container.section {
+  padding-top: 1.5rem;
+  padding-bottom: 4rem;
+}
+</style>
+
+<script>
+const packageSelect = document.getElementById('packageSelect');
+const selectedPackagesDiv = document.getElementById('selectedPackages');
+
+packageSelect.addEventListener('change', function () {
+  const selectedValue = this.value;
+
+  // prevent duplicate
+  if (![...selectedPackagesDiv.children].some(div => div.innerText.includes(selectedValue))) {
+    const newItem = document.createElement('div');
+    newItem.textContent = selectedValue + " ";
+
+    const removeBtn = document.createElement('button');
+    removeBtn.textContent = "x";
+    removeBtn.style.marginLeft = "5px";
+    removeBtn.onclick = () => newItem.remove();
+
+    newItem.appendChild(removeBtn);
+    newItem.style.padding = "5px";
+    newItem.style.border = "1px solid #ccc";
+    newItem.style.borderRadius = "5px";
+    newItem.style.marginTop = "5px";
+
+    selectedPackagesDiv.appendChild(newItem);
+  }
+
+  this.selectedIndex = 0;
+});
+</script>
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/255718665620?text=Hello%20Muhammed%20Tours%2C%20I%27m%20interested%20in%20your%20tours." 
+   class="whatsapp-float" 
+   target="_blank" 
+   aria-label="Chat on WhatsApp">
+   <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
+</body>
+</html>
